@@ -38,4 +38,4 @@ The task is solved as a longest-trail problem on a directed multigraph where nod
 - **Verification:** OK
 
 ## AI Usage
-AI assistance was used to optimize the solution, add full verification and as a refresher on file handling in Python.
+AI assistance was used to optimize the solution, add full verification, and serve as a refresher on file handling in Python.
