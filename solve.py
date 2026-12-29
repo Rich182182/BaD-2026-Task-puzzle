@@ -484,7 +484,6 @@ def main() -> None:
     print(f"Input total chars: {input_chars}")
     print(f"Longest chain length (pieces): {len(edge_order)}")
     print(f"Result total chars: {len(sequence)}")
-    print("Verification: OK")
     print("Saved to result.txt")
 
 
