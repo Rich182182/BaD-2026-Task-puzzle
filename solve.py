@@ -129,7 +129,6 @@ def solve_puzzle(pieces: list[str]) -> tuple[list[int], str]:
 
     sys.setrecursionlimit(max(10000, n * 2 + 500))
 
-    # Відображення 2-цифрових префіксів/суфіксів у цілі індекси вершин
     node_to_id: dict[str, int] = {}
 
     def get_node_id(s: str) -> int:
@@ -297,7 +296,6 @@ def solve_puzzle(pieces: list[str]) -> tuple[list[int], str]:
             ub_edge_w = total_w - (min_cost // scale)
             ub_edge_cnt = total_edges - (min_cost % scale)
 
-        # Побудова валідного ланцюга зі збережених ребер (компонента start_u)
         kept_adj: dict[int, list[int]] = defaultdict(list)
         for x, _, lst, s_pos, gc, rv, ri in edge_records:
             kept = mcf.g[rv][ri][1]
@@ -366,7 +364,6 @@ def solve_puzzle(pieces: list[str]) -> tuple[list[int], str]:
             if not candidates:
                 return
 
-            # Якщо хід єдиний — одразу йдемо далі без зайвих обчислень меж
             if len(candidates) == 1 and depth > 0:
                 v = candidates[0]
                 w, p_idx = pair_edges[u][v].pop()
