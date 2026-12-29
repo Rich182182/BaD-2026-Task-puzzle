@@ -29,5 +29,13 @@ The task is solved as a longest-trail problem on a directed multigraph where nod
 - **Hierholzer's algorithm:** builds valid Eulerian trails from the flow solution as candidate lower bounds.
 - **Verification:** checks fragment uniqueness, 2-digit overlaps, and final string reconstruction before saving `result.txt`.
 
+## Last Run (`source.txt`)
+- **Elapsed:** 2.297s
+- **Total pieces:** 142
+- **Input total chars:** 852
+- **Longest chain length (pieces):** 67
+- **Result total chars:** 270
+- **Verification:** OK
+
 ## AI Usage
 AI assistance was used to optimize the solution, add full verification and as a refresher on file handling in Python.
