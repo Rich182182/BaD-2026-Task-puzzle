@@ -35,7 +35,6 @@ The task is solved as a longest-trail problem on a directed multigraph where nod
 - **Input total chars:** 852
 - **Longest chain length (pieces):** 67
 - **Result total chars:** 270
-- **Verification:** OK
 
 ## AI Usage
 AI assistance was used to optimize the solution, add full verification, and serve as a refresher on file handling in Python.
